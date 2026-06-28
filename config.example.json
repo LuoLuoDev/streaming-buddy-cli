@@ -1,0 +1,7 @@
+{
+  "api_endpoint": "https://your-server.com",
+  "api_key": "",
+  "timeout": 10,
+  "language": "zh",
+  "region": "CN"
+}
